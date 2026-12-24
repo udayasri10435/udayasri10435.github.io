@@ -1,0 +1,69 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/41zrukdw1tjvk.js"
+3:"/_next/static/chunks/0gy7tc0zcbi7z.js"
+4:I[55068,["$2","$3"],"SiteNav"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:"/_next/static/chunks/445oogxu-nn6h.js"
+8:I[5014,["$2","$3","$7"],"default"]
+9:I[5500,["$2","$3"],"Image"]
+33:"ViewportBoundary"
+34:I[97367,["$2","$3"],"$33"]
+35:"MetadataBoundary"
+36:I[97367,["$2","$3"],"$35"]
+37:"$Sreact.suspense"
+:HL["/_next/static/chunks/2pvlmjg39b9e5.css","style"]
+b:X
+e:X
+e:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"page-shell MILkoW_page","children":[["$","header",null,{"className":"MILkoW_masthead","children":[["$","svg",null,{"className":"MILkoW_landscape","viewBox":"0 0 720 300","fill":"none","aria-hidden":"true","children":[["$","g",null,{"stroke":"currentColor","strokeWidth":".8","children":[["$","circle",null,{"cx":"475","cy":"111","r":"65","strokeOpacity":".65"}],["$","circle",null,{"cx":"475","cy":"111","r":"79","strokeDasharray":"2 7"}],["$","path",null,{"d":"M365 111h220M475 17v111","strokeOpacity":".4"}],[["$","path","0",{"opacity":0.64,"d":"M0 160 Q90 240 202 125 T428 157 C545 268 563 -40 720 97"}],["$","path","1",{"opacity":0.626,"d":"M0 162 Q90 241 205 129 T430 160 C545 266 563 -31 720 101"}],["$","path","2",{"opacity":0.612,"d":"M0 164 Q90 242 208 133 T432 163 C545 264 563 -22 720 105"}],["$","path","3",{"opacity":0.598,"d":"M0 166 Q90 243 211 137 T434 166 C545 262 563 -13 720 109"}],["$","path","4",{"opacity":0.584,"d":"M0 168 Q90 244 214 141 T436 169 C545 260 563 -4 720 113"}],["$","path","5",{"opacity":0.5700000000000001,"d":"M0 170 Q90 245 217 145 T438 172 C545 258 563 5 720 117"}],["$","path","6",{"opacity":0.556,"d":"M0 172 Q90 246 220 149 T440 175 C545 256 563 14 720 121"}],["$","path","7",{"opacity":0.542,"d":"M0 174 Q90 247 223 153 T442 178 C545 254 563 23 720 125"}],["$","path","8",{"opacity":0.528,"d":"M0 176 Q90 248 226 157 T444 181 C545 252 563 32 720 129"}],["$","path","9",{"opacity":0.514,"d":"M0 178 Q90 249 229 161 T446 184 C545 250 563 41 720 133"}],["$","path","10",{"opacity":0.5,"d":"M0 180 Q90 250 232 165 T448 187 C545 248 563 50 720 137"}],["$","path","11",{"opacity":0.486,"d":"M0 182 Q90 251 235 169 T450 190 C545 246 563 59 720 141"}],"$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]]}],"$L2a"]}],"$L2b","$L2c","$L2d"]}],"$L2e"]}],["$L2f","$L30"],"$L31"]}],"p":"$@32","v":null,"s":"$b"}}]]
+f:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@10","v":"$e","s":"$b"},"c":"$Q11"}]]
+c:[["children",{"s":"ashemu","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2pvlmjg39b9e5.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/41zrukdw1tjvk.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0gy7tc0zcbi7z.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","$L4",null,{}],["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"className":"inner-page","children":["$","div",null,{"className":"page-shell not-found","children":[["$","span",null,{"className":"not-found-mark","children":"A"}],["$","p",null,{"className":"eyebrow","children":"Somewhere off the map"}],["$","h1",null,{"children":"This page could not be found."}],["$","p",null,{"children":"The page may have moved, or the address may be incomplete."}],["$","a",null,{"href":"/ashemu/","className":"button button-gold","children":["Return home ",["$","$L8",null,{"icon":{"name":"arrow-up-right","size":24,"node":[["path",{"d":"M7 7h10v10","key":"1tivn9"}],["path",{"d":"M7 17 17 7","key":"1vkiza"}]]},"size":14}]]}]]}]}],[]]}],["$","footer",null,{"className":"site-footer","children":["$","div",null,{"className":"page-shell","children":[["$","div",null,{"className":"footer-main","children":[["$","div",null,{"className":"footer-brand","children":[["$","$L9",null,{"src":"/brand/ashemu-emblem.png","width":58,"height":58,"alt":"Ashemu Studio emblem"}],["$","div",null,{"children":[["$","span",null,{"children":"ASHEMU"}],["$","small",null,{"children":"STUDIO"}]]}],["$","p",null,{"children":"Imagination into worlds."}]]}],["$","div",null,{"className":"footer-links","children":[["$","div",null,{"children":[["$","span",null,{"className":"footer-label","children":"Explore"}],["$","a",null,{"href":"/ashemu/games/","children":"Games"}],["$","a",null,{"href":"/ashemu/projects/","children":"My projects"}],["$","a",null,{"href":"/ashemu/about/","children":"Our studio"}],["$","a",null,{"href":"/ashemu/journal/","children":"Journal"}]]}],["$","div",null,{"children":[["$","span",null,{"className":"footer-label","children":"Connect"}],["$","a",null,{"href":"/ashemu/contact/","children":["Contact ",["$","$L8",null,{"icon":"$0:t:t:d:r:props:children:1:props:children:props:children:1:props:notFound:0:props:children:props:children:4:props:children:1:props:icon","size":12}]]}],["$","a",null,{"href":"/ashemu/journal/#film","children":"Studio film"}]]}],["$","div",null,{"children":[["$","span",null,{"className":"footer-label","children":"Information"}],["$","a",null,{"href":"/ashemu/legal/privacy/","children":"Privacy policy"}],false]}]]}]]}],["$","div",null,{"className":"footer-bottom","children":[["$","span",null,{"children":"© 2026 Ashemu Studio. All rights reserved."}],["$","span",null,{"children":["Built with imagination ",["$","span",null,{"className":"gold-dot","children":"✦"}]]}]]}]]}]}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[null,["$","$L34",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L36",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$37",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"My projects | Ashemu Studio"}],["$","meta","1",{"name":"description","content":"Explore games, creative tools and other public projects by @udayasri10435 on GitHub."}],["$","meta","2",{"name":"application-name","content":"Ashemu Studio"}],["$","meta","3",{"name":"keywords","content":"Ashemu Studio,indie game studio,game development,independent games"}],["$","link","4",{"rel":"canonical","href":"https://udayasri10435.github.io/ashemu/projects/"}],["$","meta","5",{"property":"og:title","content":"Ashemu Studio — Crafting Worlds"}],["$","meta","6",{"property":"og:description","content":"An independent game development studio creating immersive worlds and original gaming experiences."}],["$","meta","7",{"property":"og:site_name","content":"Ashemu Studio"}],["$","meta","8",{"property":"og:image","content":"https://udayasri10435.github.io/brand/ashemu-intro-poster.webp"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Ashemu Studio — Crafting Worlds"}],["$","meta","12",{"name":"twitter:description","content":"An independent game development studio creating immersive worlds and original gaming experiences."}],["$","meta","13",{"name":"twitter:image","content":"https://udayasri10435.github.io/brand/ashemu-intro-poster.webp"}],["$","link","14",{"rel":"icon","href":"/brand/ashemu-icon.png"}],["$","link","15",{"rel":"apple-touch-icon","href":"/brand/ashemu-icon.png"}],"$L38"]}]}],null]}],null]}],"p":"$@39","v":null,"s":"$b"}},"u":"$@3a","b":"4gfb9dQKyVop9K_mvGf0N"}
+3b:"ProjectDirectory"
+3c:I[41276,["$2","$3","$7"],"$3b"]
+3d:I[97367,["$2","$3"],"OutletBoundary"]
+3f:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/2kv5qn5lzklwm.css","style"]
+12:["$","path","12",{"opacity":0.472,"d":"M0 184 Q90 252 238 173 T452 193 C545 244 563 68 720 145"}]
+13:["$","path","13",{"opacity":0.458,"d":"M0 186 Q90 253 241 177 T454 196 C545 242 563 77 720 149"}]
+14:["$","path","14",{"opacity":0.444,"d":"M0 188 Q90 254 244 181 T456 199 C545 240 563 86 720 153"}]
+15:["$","path","15",{"opacity":0.43000000000000005,"d":"M0 190 Q90 255 247 185 T458 202 C545 238 563 95 720 157"}]
+16:["$","path","16",{"opacity":0.41600000000000004,"d":"M0 192 Q90 256 250 189 T460 205 C545 236 563 104 720 161"}]
+17:["$","path","17",{"opacity":0.402,"d":"M0 194 Q90 257 253 193 T462 208 C545 234 563 113 720 165"}]
+18:["$","path","18",{"opacity":0.388,"d":"M0 196 Q90 258 256 197 T464 211 C545 232 563 122 720 169"}]
+19:["$","path","19",{"opacity":0.374,"d":"M0 198 Q90 259 259 201 T466 214 C545 230 563 131 720 173"}]
+1a:["$","path","20",{"opacity":0.36,"d":"M0 200 Q90 260 262 205 T468 217 C545 228 563 140 720 177"}]
+1b:["$","path","21",{"opacity":0.34600000000000003,"d":"M0 202 Q90 261 265 209 T470 220 C545 226 563 149 720 181"}]
+1c:["$","path","22",{"opacity":0.332,"d":"M0 204 Q90 262 268 213 T472 223 C545 224 563 158 720 185"}]
+1d:["$","path","23",{"opacity":0.318,"d":"M0 206 Q90 263 271 217 T474 226 C545 222 563 167 720 189"}]
+1e:["$","path","24",{"opacity":0.304,"d":"M0 208 Q90 264 274 221 T476 229 C545 220 563 176 720 193"}]
+1f:["$","path","25",{"opacity":0.29,"d":"M0 210 Q90 265 277 225 T478 232 C545 218 563 185 720 197"}]
+20:["$","path","26",{"opacity":0.276,"d":"M0 212 Q90 266 280 229 T480 235 C545 216 563 194 720 201"}]
+21:["$","path","27",{"opacity":0.262,"d":"M0 214 Q90 267 283 233 T482 238 C545 214 563 203 720 205"}]
+22:["$","path","28",{"opacity":0.248,"d":"M0 216 Q90 268 286 237 T484 241 C545 212 563 212 720 209"}]
+23:["$","path","29",{"opacity":0.23399999999999999,"d":"M0 218 Q90 269 289 241 T486 244 C545 210 563 221 720 213"}]
+24:["$","path","30",{"opacity":0.22000000000000003,"d":"M0 220 Q90 270 292 245 T488 247 C545 208 563 230 720 217"}]
+25:["$","path","31",{"opacity":0.20600000000000002,"d":"M0 222 Q90 271 295 249 T490 250 C545 206 563 239 720 221"}]
+26:["$","path","32",{"opacity":0.192,"d":"M0 224 Q90 272 298 253 T492 253 C545 204 563 248 720 225"}]
+27:["$","path","33",{"opacity":0.178,"d":"M0 226 Q90 273 301 257 T494 256 C545 202 563 257 720 229"}]
+28:["$","path","34",{"opacity":0.16399999999999998,"d":"M0 228 Q90 274 304 261 T496 259 C545 200 563 266 720 233"}]
+29:["$","path","35",{"opacity":0.15000000000000002,"d":"M0 230 Q90 275 307 265 T498 262 C545 198 563 275 720 237"}]
+2a:["$","g",null,{"fill":"currentColor","children":[["$","circle",null,{"cx":"475","cy":"46","r":"3"}],["$","circle",null,{"cx":"213","cy":"57","r":"2"}],["$","circle",null,{"cx":"640","cy":"32","r":"1.7"}],["$","path",null,{"d":"M323 23l2 9 9 2-9 2-2 9-2-9-9-2 9-2zM579 68l1.5 6 6 1.5-6 1.5-1.5 6-1.5-6-6-1.5 6-1.5z"}]]}]
+2b:["$","p",null,{"className":"eyebrow","children":"GitHub portfolio"}]
+2c:["$","h1",null,{"children":["My ",["$","em",null,{"children":"projects."}]]}]
+2d:["$","div",null,{"className":"MILkoW_profile","children":[["$","a",null,{"href":"https://github.com/udayasri10435","target":"_blank","rel":"noopener noreferrer","children":[["$","$L8",null,{"icon":{"name":"git-branch","size":24,"node":[["path",{"d":"M15 6a9 9 0 0 0-9 9V3","key":"1cii5b"}],["circle",{"cx":"18","cy":"6","r":"3","key":"1h7g24"}],["circle",{"cx":"6","cy":"18","r":"3","key":"fqmcym"}]]},"size":16}]," @","udayasri10435"," ",["$","$L8",null,{"icon":"$0:t:t:d:r:props:children:1:props:children:props:children:1:props:notFound:0:props:children:props:children:4:props:children:1:props:icon","size":14}]]}],["$","span",null,{"children":[554," public repositories"]}]]}]
+2e:["$","$L3c",null,{}]
+2f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2kv5qn5lzklwm.css","precedence":"next"}]
+30:["$","script","script-0",{"src":"/_next/static/chunks/445oogxu-nn6h.js","async":true}]
+31:["$","$L3d",null,{"children":["$","$37",null,{"name":"Next.MetadataOutlet","children":"$@3e"}]}]
+38:["$","$L3f","16",{}]
+b:300
+3e:null
+3a:true
+b:C
+10:"$undefined"
+d:"$undefined"
+a:"$undefined"
+39:"$undefined"
+32:"$undefined"
