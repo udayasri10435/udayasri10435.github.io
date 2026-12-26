@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/21iv54-pikl1a.js"
+4:"/_next/static/chunks/3denmq8kjzewd.js"
+5:"/_next/static/chunks/2n12qctgnfe96.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+e:"/_next/static/chunks/3kf4lwsr0iqbg.js"
+f:I[67325,["$3","$4","$5","$e"],"GoogleProfile"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$3","$4","$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$3","$4","$5"],"$16"]
+18:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"inner-page auth-page","children":["$","div",null,{"className":"page-shell","children":[["$","div",null,{"className":"auth-intro","children":[["$","p",null,{"className":"eyebrow","children":"Ashemu Studio"}],["$","h1",null,{"children":["Your player",["$","br",null,{}],["$","em",null,{"children":"account."}]]}],["$","a",null,{"href":"/ashemu/games/","className":"text-link","children":"Explore games"}]]}],["$","section",null,{"className":"auth-card player-card","aria-label":"Player account","children":[["$","$Lf",null,{"clientId":"683640482918-139sjbmuqt7ubgh8c9h2r46i1kh82bjt.apps.googleusercontent.com"}],["$","a",null,{"href":"/ashemu/legal/privacy/","className":"text-link","children":"Privacy policy"}]]}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/3kf4lwsr0iqbg.js","async":true}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$a"}}]]
+b:[["children",{"s":"account","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@c","v":"$9","s":"$a"},"c":"$Qd"}]]
+1:[["children",{"s":"ashemu","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Player account | Ashemu Studio"}],["$","meta","1",{"name":"description","content":"Ashemu Studio is an independent game development studio creating immersive worlds, unforgettable adventures and original gaming experiences."}],["$","meta","2",{"name":"application-name","content":"Ashemu Studio"}],["$","meta","3",{"name":"keywords","content":"Ashemu Studio,indie game studio,game development,independent games"}],["$","meta","4",{"name":"referrer","content":"strict-origin"}],["$","meta","5",{"name":"robots","content":"noindex, nofollow"}],["$","link","6",{"rel":"canonical","href":"https://udayasri10435.github.io/ashemu/account/"}],["$","meta","7",{"property":"og:title","content":"Ashemu Studio — Crafting Worlds"}],["$","meta","8",{"property":"og:description","content":"An independent game development studio creating immersive worlds and original gaming experiences."}],["$","meta","9",{"property":"og:site_name","content":"Ashemu Studio"}],["$","meta","10",{"property":"og:image","content":"https://udayasri10435.github.io/brand/ashemu-intro-poster.webp"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"Ashemu Studio — Crafting Worlds"}],["$","meta","14",{"name":"twitter:description","content":"An independent game development studio creating immersive worlds and original gaming experiences."}],["$","meta","15",{"name":"twitter:image","content":"https://udayasri10435.github.io/brand/ashemu-intro-poster.webp"}],["$","link","16",{"rel":"icon","href":"/brand/ashemu-icon.png"}],["$","link","17",{"rel":"apple-touch-icon","href":"/brand/ashemu-icon.png"}],["$","$L18","18",{}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$a"}},"u":"$@1a","b":"kANg56u3jip3nWFA172-3"}
+12:null
+1a:true
+a:300
+a:C
+c:"$undefined"
+8:"$undefined"
+19:"$undefined"
+13:"$undefined"
